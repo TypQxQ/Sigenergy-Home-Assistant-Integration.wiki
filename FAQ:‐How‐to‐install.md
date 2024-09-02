@@ -2,12 +2,12 @@
 
 ## Overview 
 
-This does not come as an integration, you can set up by clicking something in the HomeAssistant GUI. 
+To integrate Sigenergy we need to do a couple of steps:
 
 It is not and "installation" process, but more a "configuration". For this, you need to add some information to the home assistant configuration files:
 
 Use the Visual Studio Code Server add-on for configuration. In the screenshot, the relevant files for the Sigenergy integration are highlighted, which you need to modify:
-![image](https://github.com/mkaiser/Sungrow-SHx-Inverter-Modbus-Home-Assistant/blob/main/doc/images/HA_config_vscode.png)
+![image](https://github.com/TypQxQ/Sigenergy-Home-Assistant-Integration/blob/main/doc/images/HA_config_vscode.png)
 
 
 ##  Configuration in secrets.yaml
