@@ -1,6 +1,6 @@
 #  Configure dashboards (see screenshots below)
 ## PV dashboard
-Navigate to folder [dashboards/_mkaiser](../tree/main/dashboards/_DefaultDashboard_mkaiser) and follow the instructions in [README.md](../dashboards/_DefaultDashboard_mkaiser/README.md)
+Navigate to folder [dashboards/_DefaultDashboard_TypQxQ](../tree/main/dashboards/_DefaultDashboard_TypQxQ) and follow the instructions in [README.md](../dashboards/_DefaultDashboard_TypQxQ/README.md)
 
 Browse the "dashboards" folder for other contributed dashboards :)
 
